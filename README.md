@@ -98,4 +98,4 @@ Training and simulation systems built for the Air Force.
   <img src="https://komarev.com/ghpvc/?username=aaaraafaat&label=Profile+views&color=blue&style=flat" alt="Profile views">
 </p>
 
-<sub>All images and screenshots on this page are of my own work and use synthetic or illustrative data. Nothing here represents the position of any other organisation.</sub>
+<sub>All images and screenshots on this page are of my own work. Some use synthetic or illustrative data, and identifying details are covered. Nothing here represents the position of any other organisation.</sub>
