@@ -73,14 +73,6 @@ Training and simulation tools I led or helped build in my flying career.
 
 2020. Google Maps API with layered custom charts, for preparing route and navigation charts. I was a team member. The chart is not shown here, because it starts from a real airfield.
 
-### Planning-tool interface prototypes
-
-2026. Web prototypes of a planning tool's screens, used to agree the interface with its users before vendor development. Made-up data only. The screens are not shown here, because the tool is official work.
-
-### In progress
-
-A flight-debrief app that replays training flights in 3D and scores maneuvers against the syllabus. A proof-of-concept data link that sends a moving vehicle's position to a ground station and checks the link. I set the requirements and the screen design for both and direct the build with AI-assisted coding (Claude Code). Both are private for now.
-
 ## Tools
 
 `Python` · `PyTorch` · `OpenCV` · `pandas` · `scikit-learn` · `Ultralytics / YOLO` · `Git` · `LaTeX` · `Prepar3D / MSFS` · `Claude Code`
