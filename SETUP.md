@@ -48,7 +48,6 @@ Eight placeholders are in `images/`. Each one names what belongs there and state
 | `ops-01.png` | Flying operations app — daily schedule builder |
 | `ops-02.png` | Flying operations app — trainee progress monitor |
 | `ops-03.png` | Flying operations app — syllabus and sortie tracking |
-| `mission-planner.png` | Flight planning tool output |
 
 **Keep the filenames identical.** Drop your image in, keep the name, and the README needs no edit at all.
 
@@ -105,4 +104,4 @@ It does not need to be finished. It needs to exist. A reviewer forms a judgement
 
 ## 6. Before you make the images public
 
-Your own standing rule: Air Force project media requires frame-by-frame vetting before anything goes public. That applies to the simulator, VR and mission-planner images and not to thesis figures. You have said you want professors to see them, which is the right call — but check each frame for unit markings, serial numbers, screen content and anything visible through a window before it goes up. Once it is on a public repo it is in someone's cache.
+Your own standing rule: Air Force project media requires frame-by-frame vetting before anything goes public. That applies to the simulator and VR images and not to thesis figures. You have said you want professors to see them, which is the right call. Check each frame for unit markings, serial numbers, screen content and anything visible through a window before it goes up. Once it is on a public repo it is in someone's cache.
