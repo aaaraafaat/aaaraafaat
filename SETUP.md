@@ -43,8 +43,8 @@ Eight placeholders are in `images/`. Each one names what belongs there and state
 |---|---|
 | `pcatd-01.png` | PC-based training device, exterior |
 | `pcatd-02.png` | PC-based training device, cockpit interior |
-| `vr-01.png` | VR combat simulator rig |
-| `vr-02.png` | VR combat simulator in use |
+| `vr-01.png` | VR part-task trainer rig |
+| `vr-02.png` | VR part-task trainer in use |
 | `ops-01.png` | Flying operations app — daily schedule builder |
 | `ops-02.png` | Flying operations app — trainee progress monitor |
 | `ops-03.png` | Flying operations app — syllabus and sortie tracking |
