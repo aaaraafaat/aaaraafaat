@@ -6,7 +6,6 @@ I am a flying instructor and former fighter pilot with a Master of Science (MSc)
 As an instructor I taught students when to trust the autopilot and when to take control back.
 I now study the same question for machine vision.
 I am looking for a PhD position starting in autumn 2027.
-I am happy to hear about PhD positions and about work in safe autonomy.
 
 ---
 
@@ -77,5 +76,9 @@ Training and simulation tools I led or helped build in my flying career.
 ## Tools
 
 `Python` · `PyTorch` · `OpenCV` · `pandas` · `scikit-learn` · `Ultralytics / YOLO` · `Git` · `LaTeX` · `Prepar3D / MSFS` · `Claude Code`
+
+## Contact
+
+I am happy to hear about PhD positions and about work in safe autonomy. Write to [aaaraafaat@outlook.com](mailto:aaaraafaat@outlook.com).
 
 <sub>All images and screenshots on this page are of my own work. Some use synthetic or illustrative data, and identifying details are covered. Nothing here represents the position of any other organisation.</sub>
