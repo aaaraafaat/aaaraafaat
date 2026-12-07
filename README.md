@@ -42,7 +42,7 @@ Training, simulation and data tools I led or helped build in my flying career.
 
 ### Flight debrief app
 
-2026, in progress. It replays a recorded training flight so an instructor and a student can go through it together.
+2026, in progress. It replays a recorded training flight so an instructor and a student can go through it together. It shows the flight on a three-dimensional map, scores the manoeuvres against the syllabus and writes a spoken debrief.
 
 <table>
   <tr>
@@ -54,10 +54,6 @@ Training, simulation and data tools I led or helped build in my flying career.
 <sub>Demo data. No real flight or vehicle is shown.</sub>
 
 
-**My part.** I set the requirements and the screen design, and I test the results. I direct the build with Claude Code. The app shows the flight on a three-dimensional map, scores the manoeuvres against the syllabus and writes a spoken debrief.
-
-**One limit.** It is still being built.
-
 <details><summary>In plain words</summary>
 
 - **Debrief:** The talk after a flight about what went well and what to improve.
@@ -65,13 +61,12 @@ Training, simulation and data tools I led or helped build in my flying career.
 - **Three-dimensional map:** A map that shows height as well as position.
 - **Manoeuvre:** A planned movement of the aircraft, such as a turn.
 - **Syllabus:** The list of what a student has to learn, in order.
-- **Claude Code:** An AI (artificial intelligence) tool that writes program code from written instructions.
 
 </details>
 
-### Air training picture, design mock
+### Air training picture
 
-2026, in progress. One screen that shows real aircraft, simulator aircraft and computer-made ones from a training flight together.
+2026, in progress. A screen design that brings real aircraft, simulator aircraft and computer-made ones from a training flight into one picture.
 
 <table>
   <tr>
@@ -83,21 +78,16 @@ Training, simulation and data tools I led or helped build in my flying career.
 <sub>Demo data. No real flight or vehicle is shown.</sub>
 
 
-**My part.** I set the requirements and chose the screen design. I directed the build with Claude Code.
-
-**One limit.** It is a clickable design mock with invented names, places and figures. It is not in use.
-
 <details><summary>In plain words</summary>
 
 - **Live, virtual, computer-made:** A real aircraft, a person in a simulator, and an aircraft the computer flies.
-- **Design mock:** A clickable picture of a screen, made to settle the design before the working software.
 - **Closure:** How fast two aircraft are getting nearer to each other.
 
 </details>
 
 ### Ground and vehicle data link
 
-2026, in progress. Software that sends a moving vehicle's position to a ground station, shows whether the link is healthy and puts every unit on one map.
+2026, in progress. Software that sends a moving vehicle's position to a ground station, shows whether the link is healthy and puts every unit on one map. The station answers each report and records it for replay, with screens for a desktop and a tablet.
 
 <table>
   <tr>
@@ -109,28 +99,18 @@ Training, simulation and data tools I led or helped build in my flying career.
 <sub>Demo data. No real flight or vehicle is shown.</sub>
 
 
-**My part.** I set the requirements and designed the screens for a desktop and a tablet. I directed the build with Claude Code, then tested it and wrote a test plan that goes step by step from the bench to a vehicle. The ground station answers each report and records every one for replay.
-
-**One limit.** It is a proof of concept. Bench tests have run, and a first ground test over a radio link ran in November. It is not in use.
-
 <details><summary>In plain words</summary>
 
 - **Data link:** A connection that carries data, here between vehicles and a ground station.
 - **Ground station:** The computer on the ground that receives the reports.
 - **Link health:** Whether reports still arrive in time, judged by the software.
-- **Proof of concept:** A first version made to show that an idea can work.
-- **Bench test:** A test on a table before the equipment is taken out.
 
 </details>
 
-### Low-cost flight data logger
+### Flight data logger
 
-2026, in progress. A small device that records where it is and how it moves, so the journey can be studied afterwards.
+2026, in progress. A device that records where it is and how it moves, so the journey can be studied afterwards. It records satellite positioning (GNSS), an inertial sensor and air pressure, and a Kalman filter blends the readings into height and climb rate.
 
-
-**My part.** I set the requirements, chose the parts, planned the tests and studied the data. It records satellite positioning (GNSS), an inertial sensor and air pressure. A Kalman filter blends the satellite and pressure readings into height and climb rate. The circuit boards and their software were built with technical help and artificial intelligence (AI) assistance. In bench tests at rest, heading drift fell from about 6 degrees a minute to about 0.14.
-
-**One limit.** It is a prototype, tested on the bench and on the road. It is not approved for flight.
 
 <details><summary>In plain words</summary>
 
@@ -138,14 +118,12 @@ Training, simulation and data tools I led or helped build in my flying career.
 - **GNSS (Global Navigation Satellite System):** Positioning by satellites, as in a phone's map.
 - **Inertial sensor:** A part that feels turning and speeding up.
 - **Kalman filter:** A method that blends two imperfect readings into one better estimate.
-- **Heading drift:** The slow error that makes the device think it is turning when it is still.
-- **Prototype:** An early working version made to learn from.
 
 </details>
 
 ### PC-based flight training device
 
-2024 to 2025. A flight simulator built around ordinary computers, for practising on the ground.
+2024 to 2025. A flight simulator for basic practice and for practising parts of a flight on the ground, with Prepar3D, Microsoft Flight Simulator (MSFS) and head and eye tracking. The work earned a Chief of Air Staff Commendation in 2026.
 
 <table>
   <tr>
@@ -155,17 +133,11 @@ Training, simulation and data tools I led or helped build in my flying career.
 </table>
 
 
-**My part.** I led the project. I studied seating and screen layouts, drew the design and had it approved. I managed buying and the budget and directed the build team. It uses off-the-shelf parts, with Prepar3D and Microsoft Flight Simulator (MSFS), and head and eye tracking. It cost about one hundredth of a full simulator. The work earned a Chief of Air Staff Commendation in 2026.
-
-**One limit.** It is for basic practice and for practising parts of a flight. It does not replace a full simulator.
-
 <details><summary>In plain words</summary>
 
-- **PC-based:** It runs on ordinary personal computers.
-- **Off-the-shelf parts:** Parts that anyone can buy ready made.
+- **PC-based:** It runs on personal computers.
 - **Prepar3D and MSFS:** Commercial programs that draw the world and copy how an aircraft flies.
 - **Head and eye tracking:** Sensors that follow where the pilot is looking.
-- **Full simulator:** A large and costly simulator that copies the whole aircraft closely.
 
 </details>
 
@@ -181,8 +153,6 @@ Training, simulation and data tools I led or helped build in my flying career.
 </table>
 
 
-**My part.** I put forward the idea. Later I advised on the build of a virtual reality training device.
-
 <details><summary>In plain words</summary>
 
 - **Virtual reality (VR):** A computer-made world seen through a headset that follows your head.
@@ -192,7 +162,7 @@ Training, simulation and data tools I led or helped build in my flying career.
 
 ### Flying schedule and trainee progress app
 
-2023 to 2026. It builds each day's flying plan and shows how far every student has come through the syllabus.
+2023 to 2026. It builds each day's flying plan within the limits for aircraft, instructors and students, and shows how far every student has come through the syllabus.
 
 <table>
   <tr>
@@ -203,22 +173,17 @@ Training, simulation and data tools I led or helped build in my flying career.
 </table>
 
 
-**My part.** I designed it and set its scheduling rules. It began as a spreadsheet tracker. I then directed the build of a web app with Claude Code. The app respects the limits for aircraft, instructors and students.
-
 <details><summary>In plain words</summary>
 
 - **Web app:** A program you use inside a web browser.
 - **Scheduling rules:** The conditions a plan must meet, such as how often a person may fly in a day.
-- **Spreadsheet:** A table of cells that can calculate by itself.
 
 </details>
 
 ### Route and navigation chart tool
 
-2020\. A tool that helps prepare route maps for a flight.
+2020\. A tool that helps prepare route maps for a flight, using the Google Maps API (application programming interface) with added chart layers.
 
-
-**My part.** I was a team member. The tool used the Google Maps API (application programming interface) with our own chart layers.
 
 The chart is not shown here, because it starts from a real airfield.
 
@@ -232,7 +197,7 @@ The chart is not shown here, because it starts from a real airfield.
 
 ## Tools
 
-`Python` · `PyTorch` · `OpenCV` · `pandas` · `scikit-learn` · `Ultralytics / YOLO` · `Git` · `LaTeX` · `Prepar3D / MSFS` · `Claude Code`
+`Python` · `PyTorch` · `OpenCV` · `pandas` · `scikit-learn` · `Ultralytics / YOLO` · `Git` · `LaTeX` · `Prepar3D / MSFS`
 
 ## Contact
 
