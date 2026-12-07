@@ -2,10 +2,9 @@
 
 Dhaka, Bangladesh · [aaaraafaat@outlook.com](mailto:aaaraafaat@outlook.com) · [Website](https://aaaraafaat.github.io) · [LinkedIn](https://linkedin.com/in/aaaraafaat) · [CV (PDF)](cv/Arafat_CV_Academic_2026.pdf)
 
-I am a flying instructor and former fighter pilot with a Master of Science (MSc) in Data Science and Machine Learning.
-As an instructor I taught students when to trust the autopilot and when to take control back.
-I now study the same question for machine vision.
-I am looking for a PhD position starting in autumn 2027.
+Fighter pilot, military officer and flight instructor with a passion for technology. I love building software.
+
+As a flight instructor I taught students when to trust the autopilot and when to take control back. I now study the same question for machine vision.
 
 ---
 
@@ -51,7 +50,7 @@ Training, simulation and data tools I led or helped build in my flying career.
   </tr>
 </table>
 
-<sub>Demo data. No real flight or vehicle is shown.</sub>
+<sub>Demo data. No real flight, vehicle or asset is shown.</sub>
 
 
 <details><summary>In plain words</summary>
@@ -64,30 +63,31 @@ Training, simulation and data tools I led or helped build in my flying career.
 
 </details>
 
-### Air training picture
+### Combined situational awareness picture
 
-2026, in progress. A screen design that brings real aircraft, simulator aircraft and computer-made ones from a training flight into one picture.
+2026, in progress. A screen design that brings live, simulated and computer-made units from any domain into one picture: air, land, sea or a mix. The same idea suits any operation where many moving things must be understood at a glance, from fleet control to emergency response.
 
 <table>
   <tr>
-    <td width="50%" align="center"><img src="images/air-picture-1.png" width="100%" alt="Night view of an invented training area in three dimensions, with two groups of aircraft and ground markers and a timeline below."></td>
-    <td width="50%" align="center"><img src="images/air-picture-2.png" width="100%" alt="Two aircraft selected, with the distance between them, how fast they close and the working of one angle shown at the side."></td>
+    <td width="50%" align="center"><img src="images/air-picture-1.png" width="100%" alt="Night view of an invented area in three dimensions, with two groups of moving units, ground markers and a timeline below."></td>
+    <td width="50%" align="center"><img src="images/air-picture-2.png" width="100%" alt="Two units selected, with the distance between them, how fast they close and the working of one angle shown at the side."></td>
   </tr>
 </table>
 
-<sub>Demo data. No real flight or vehicle is shown.</sub>
+<sub>Demo data. No real flight, vehicle or asset is shown.</sub>
 
 
 <details><summary>In plain words</summary>
 
-- **Live, virtual, computer-made:** A real aircraft, a person in a simulator, and an aircraft the computer flies.
-- **Closure:** How fast two aircraft are getting nearer to each other.
+- **Situational awareness:** Knowing what is around you, where it is and where it is going.
+- **Live, virtual, computer-made:** A real unit, a person in a simulator, and a unit the computer moves.
+- **Closure:** How fast two moving units are getting nearer to each other.
 
 </details>
 
-### Ground and vehicle data link
+### Data link for distributed assets
 
-2026, in progress. Software that sends a moving vehicle's position to a ground station, shows whether the link is healthy and puts every unit on one map. The station answers each report and records it for replay, with screens for a desktop and a tablet.
+2026, in progress. Software for communicating with assets of any kind, wherever they are. A control station answers each report, shows whether each link is healthy, puts every asset on one map and records it all for replay, on a desktop and a tablet. The same design can serve transport fleets, boats, field teams, emergency services or remote sensors.
 
 <table>
   <tr>
@@ -96,13 +96,14 @@ Training, simulation and data tools I led or helped build in my flying career.
   </tr>
 </table>
 
-<sub>Demo data. No real flight or vehicle is shown.</sub>
+<sub>Demo data. No real flight, vehicle or asset is shown.</sub>
 
 
 <details><summary>In plain words</summary>
 
-- **Data link:** A connection that carries data, here between vehicles and a ground station.
-- **Ground station:** The computer on the ground that receives the reports.
+- **Data link:** A connection that carries data, here between assets and a control station.
+- **Asset:** Anything you need to follow and talk to, such as a vehicle, a boat, a team or a sensor.
+- **Control station:** The computer that receives the reports and answers them.
 - **Link health:** Whether reports still arrive in time, judged by the software.
 
 </details>
@@ -201,6 +202,6 @@ The chart is not shown here, because it starts from a real airfield.
 
 ## Contact
 
-I am happy to hear about PhD positions and about work in safe autonomy. Write to [aaaraafaat@outlook.com](mailto:aaaraafaat@outlook.com).
+[aaaraafaat@outlook.com](mailto:aaaraafaat@outlook.com)
 
 <sub>© 2026 Abu Jehad Arafat. All pictures on this page show my own work. Pictures marked as demo use made-up data, and identifying details are covered in the rest. Views here are my own and do not speak for any organisation.</sub>
