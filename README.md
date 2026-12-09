@@ -39,72 +39,15 @@ Python · PyTorch · Ultralytics (YOLO, RT-DETR) · OpenCV · pandas · scikit-l
 
 Training, simulation and data tools I led or helped build in my flying career.
 
-### Flight debrief app
+### Training analysis software
 
-2026, in progress. It replays a recorded training flight so an instructor and a student can go through it together. It shows the flight on a three-dimensional map, scores the manoeuvres against the syllabus and writes a spoken debrief.
-
-<table>
-  <tr>
-    <td width="50%" align="center"><img src="images/debrief-mono.png" width="100%" alt="Debrief screen with a plain grey map. A blue flight path loops under the aircraft, a video window sits on the right and a timeline with flying phases runs along the bottom."></td>
-    <td width="50%" align="center"><img src="images/debrief-terrain.png" width="100%" alt="The same demo flight over a satellite terrain view, with the whole path drawn above the ground."></td>
-  </tr>
-</table>
-
-<sub>Demo data. No real flight, vehicle or asset is shown.</sub>
+2026, in progress. Desktop and tablet software for reviewing recorded training sessions on a map and for keeping a record of the data connections between stations.
 
 
 <details><summary>In plain words</summary>
 
-- **Debrief:** The talk after a flight about what went well and what to improve.
-- **Recorded flight:** The aircraft's position and movement, saved while it flies.
-- **Three-dimensional map:** A map that shows height as well as position.
-- **Manoeuvre:** A planned movement of the aircraft, such as a turn.
-- **Syllabus:** The list of what a student has to learn, in order.
-
-</details>
-
-### Combined situational awareness picture
-
-2026, in progress. A screen design that brings live, simulated and computer-made units from any domain into one picture: air, land, sea or a mix. The same idea suits any operation where many moving things must be understood at a glance, from fleet control to emergency response.
-
-<table>
-  <tr>
-    <td width="50%" align="center"><img src="images/air-picture-1.png" width="100%" alt="Night view of an invented area in three dimensions, with two groups of moving units, ground markers and a timeline below."></td>
-    <td width="50%" align="center"><img src="images/air-picture-2.png" width="100%" alt="Two units selected, with the distance between them, how fast they close and the working of one angle shown at the side."></td>
-  </tr>
-</table>
-
-<sub>Demo data. No real flight, vehicle or asset is shown.</sub>
-
-
-<details><summary>In plain words</summary>
-
-- **Situational awareness:** Knowing what is around you, where it is and where it is going.
-- **Live, virtual, computer-made:** A real unit, a person in a simulator, and a unit the computer moves.
-- **Closure:** How fast two moving units are getting nearer to each other.
-
-</details>
-
-### Data link for distributed assets
-
-2026, in progress. Software for communicating with assets of any kind, wherever they are. A control station answers each report, shows whether each link is healthy, puts every asset on one map and records it all for replay, on a desktop and a tablet. The same design can serve transport fleets, boats, field teams, emergency services or remote sensors.
-
-<table>
-  <tr>
-    <td width="50%" align="center"><img src="images/link-map-day.png" width="100%" alt="Map screen over satellite imagery with simulated air, sea and ground units, each labelled with its trail, and a list of them at the side."></td>
-    <td width="50%" align="center"><img src="images/link-map-night.png" width="100%" alt="The same simulated units on the night screen, with the map seen at an angle."></td>
-  </tr>
-</table>
-
-<sub>Demo data. No real flight, vehicle or asset is shown.</sub>
-
-
-<details><summary>In plain words</summary>
-
-- **Data link:** A connection that carries data, here between assets and a control station.
-- **Asset:** Anything you need to follow and talk to, such as a vehicle, a boat, a team or a sensor.
-- **Control station:** The computer that receives the reports and answers them.
-- **Link health:** Whether reports still arrive in time, judged by the software.
+- **Recorded session:** Position and movement data saved while a training session runs.
+- **Data connection:** A link that carries reports between a station and the units it follows.
 
 </details>
 
@@ -146,13 +89,6 @@ Training, simulation and data tools I led or helped build in my flying career.
 
 2018\. A headset-based practice station for learning one part of flying at a time.
 
-<table>
-  <tr>
-    <td width="50%" align="center"><img src="images/vr-01.png" width="100%" alt="Practice stations in use, with faces covered."></td>
-    <td width="50%" align="center"><img src="images/vr-02.png" width="100%" alt="Practice stations with screens and control sticks."></td>
-  </tr>
-</table>
-
 
 <details><summary>In plain words</summary>
 
@@ -181,7 +117,7 @@ Training, simulation and data tools I led or helped build in my flying career.
 
 </details>
 
-### Route and navigation chart tool
+### Map and chart preparation tool
 
 2020\. A tool that helps prepare route maps for a flight, using the Google Maps API (application programming interface) with added chart layers.
 
