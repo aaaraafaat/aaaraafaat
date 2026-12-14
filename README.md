@@ -71,11 +71,15 @@ Training, simulation and data tools I led or helped build in my flying career.
 
 <table>
   <tr>
-    <td width="50%" align="center"><img src="images/pcatd-01.png" width="100%" alt="The cockpit seen from the seat, with a wide outside view and an instrument screen."></td>
-    <td width="50%" align="center"><img src="images/pcatd-02.png" width="100%" alt="The training device in use."></td>
+    <td width="100%" align="center"><img src="images/pcatd-01.png" width="100%" alt="The cockpit seen from the seat, with a wide outside view and an instrument screen."></td>
   </tr>
 </table>
 
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="images/device-diagram-dark.png">
+  <img src="images/device-diagram.png" width="100%" alt="How it fits together. Cockpit: Flight controls and an instrument screen. Simulator: Prepar3D and Microsoft Flight Simulator. Outside view: A wide picture on screens around the seat. Head and eye tracking follows where the pilot is looking. My part: Cockpit ergonomics, Design drawing, Budget approval, Buying, Directing the build team.">
+</picture>
 
 <details><summary>In plain words</summary>
 
